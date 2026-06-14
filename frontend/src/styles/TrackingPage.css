@@ -1,0 +1,279 @@
+.tracking-page {
+  padding: 24px;
+  background: linear-gradient(135deg, #0f0f0f 0%, #1a1a1a 100%);
+  min-height: 100vh;
+  color: #fff;
+}
+
+.tracking-header {
+  margin-bottom: 32px;
+}
+
+.tracking-header h1 {
+  font-size: 28px;
+  font-weight: 700;
+  margin: 0 0 8px 0;
+  color: #fff;
+}
+
+.tracking-subtitle {
+  font-size: 14px;
+  color: #aaa;
+  margin: 0;
+}
+
+.tracking-container {
+  background: #1a1a1a;
+  border: 1px solid #333;
+  border-radius: 12px;
+  padding: 24px;
+}
+
+/* User Header */
+.user-header {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-bottom: 32px;
+  padding-bottom: 20px;
+  border-bottom: 1px solid #333;
+}
+
+.user-info-section {
+  display: flex;
+  flex-direction: column;
+  gap: 4px;
+}
+
+.user-name {
+  font-size: 20px;
+  font-weight: 700;
+  margin: 0;
+  color: #fff;
+}
+
+.user-id {
+  font-size: 13px;
+  color: #999;
+  margin: 0;
+}
+
+.close-btn {
+  background: transparent;
+  color: #999;
+  border: 1px solid #444;
+  padding: 8px 16px;
+  border-radius: 6px;
+  cursor: pointer;
+  font-size: 13px;
+  transition: all 0.2s ease;
+}
+
+.close-btn:hover {
+  color: #fff;
+  border-color: #666;
+  background: #222;
+}
+
+/* Main Content */
+.tracking-content {
+  display: grid;
+  grid-template-columns: 280px 1fr;
+  gap: 24px;
+}
+
+/* Sidebar Stats */
+.tracking-sidebar {
+  display: flex;
+  flex-direction: column;
+  gap: 16px;
+}
+
+.stat-card {
+  background: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 16px;
+  transition: all 0.2s ease;
+}
+
+.stat-card:hover {
+  border-color: #555;
+  background: #151515;
+}
+
+.stat-icon {
+  font-size: 20px;
+  margin-bottom: 8px;
+}
+
+.stat-label {
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin: 0 0 8px 0;
+}
+
+.stat-value {
+  font-size: 32px;
+  font-weight: 700;
+  color: #ff1a54;
+  margin: 0;
+}
+
+.stat-time {
+  font-size: 14px;
+  color: #fff;
+  margin: 0 0 4px 0;
+  font-weight: 500;
+}
+
+.stat-count {
+  font-size: 20px;
+  color: #ff1a54;
+  font-weight: 700;
+  margin: 0;
+}
+
+/* Camera Items */
+.camera-item,
+.path-item {
+  background: #1a1a1a;
+  padding: 12px;
+  border-radius: 6px;
+  margin-top: 8px;
+  border: 1px solid #333;
+}
+
+.camera-name,
+.path-camera {
+  font-size: 13px;
+  color: #fff;
+  margin: 0 0 4px 0;
+  font-weight: 500;
+}
+
+.camera-ip,
+.path-ip {
+  font-size: 12px;
+  color: #999;
+  margin: 0 0 4px 0;
+}
+
+.camera-count,
+.path-date {
+  display: inline-block;
+  font-size: 11px;
+  background: #ff1a54;
+  color: #fff;
+  padding: 2px 8px;
+  border-radius: 4px;
+  margin: 0;
+}
+
+/* Timeline */
+.tracking-timeline {
+  background: #0f0f0f;
+  border: 1px solid #333;
+  border-radius: 8px;
+  padding: 24px;
+}
+
+.timeline-title {
+  font-size: 16px;
+  font-weight: 600;
+  margin: 0 0 20px 0;
+  color: #fff;
+}
+
+.timeline-group {
+  margin-bottom: 24px;
+}
+
+.timeline-date {
+  font-size: 12px;
+  color: #999;
+  text-transform: uppercase;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+  padding-left: 12px;
+}
+
+.timeline-entry {
+  display: flex;
+  gap: 12px;
+  margin-bottom: 16px;
+  padding-left: 12px;
+  position: relative;
+}
+
+.timeline-marker {
+  width: 10px;
+  height: 10px;
+  background: #ff6b6b;
+  border-radius: 50%;
+  margin-top: 4px;
+  flex-shrink: 0;
+  position: relative;
+  left: -17px;
+}
+
+.timeline-content {
+  flex: 1;
+}
+
+.timeline-camera {
+  font-size: 13px;
+  font-weight: 500;
+  color: #fff;
+  margin: 0 0 4px 0;
+}
+
+.timeline-description {
+  font-size: 12px;
+  color: #aaa;
+  margin: 0 0 4px 0;
+}
+
+.timeline-time {
+  font-size: 11px;
+  color: #666;
+}
+
+/* Responsive */
+@media (max-width: 1024px) {
+  .tracking-content {
+    grid-template-columns: 1fr;
+  }
+
+  .tracking-sidebar {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 16px;
+  }
+}
+
+@media (max-width: 768px) {
+  .tracking-page {
+    padding: 16px;
+  }
+
+  .tracking-header h1 {
+    font-size: 22px;
+  }
+
+  .user-header {
+    flex-direction: column;
+    align-items: flex-start;
+    gap: 16px;
+  }
+
+  .tracking-sidebar {
+    grid-template-columns: 1fr;
+  }
+
+  .stat-value {
+    font-size: 24px;
+  }
+}

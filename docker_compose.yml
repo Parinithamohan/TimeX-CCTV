@@ -1,0 +1,56 @@
+version: "3.9"
+
+services:
+
+  postgres:
+    image: timescale/timescaledb:latest-pg16
+    container_name: timex_postgres
+
+    environment:
+      POSTGRES_USER: timex_user
+      POSTGRES_PASSWORD: timex_pass
+      POSTGRES_DB: timex_db
+
+    ports:
+      - "5432:5432"
+
+    volumes:
+      - timex_postgres_data:/var/lib/postgresql/data
+
+    restart: always
+
+
+  rabbitmq:
+    image: rabbitmq:3-management
+    container_name: timex_rabbitmq
+
+    ports:
+      - "5672:5672"
+      - "15672:15672"
+
+    restart: always
+
+
+  minio:
+    image: minio/minio
+    container_name: timex_minio
+
+    command: server /data --console-address ":9001"
+
+    environment:
+      MINIO_ROOT_USER: minioadmin
+      MINIO_ROOT_PASSWORD: minioadmin
+
+    ports:
+      - "9000:9000"
+      - "9001:9001"
+
+    volumes:
+      - timex_minio_data:/data
+
+    restart: always
+
+
+volumes:
+  timex_postgres_data:
+  timex_minio_data:
